@@ -1,0 +1,4 @@
+Transaction ID: TXN1795248934001 | Customer ID: 101 | Name: Sonu Kumar | Amount: 710.00 | Method: UPI | Date: 21-11-2026
+Transaction ID: CASH1795248955002 | Customer ID: 103 | Name: Aniket Sharma | Amount: 125.00 | Method: Cash | Date: 21-11-2026
+Transaction ID: TXN1795253406003 | Customer ID: 104 | Name: Udisha Kushwaha | Amount: 3570.00 | Method: Credit Card | Date: 21-11-2026
+Transaction ID: TXN1795409436001 | Customer ID: 108 | Name: XYZ  | Amount: 110.00 | Method: UPI | Date: 23-11-2026

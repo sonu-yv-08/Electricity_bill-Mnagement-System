@@ -1,0 +1,11 @@
+========== ELECTRICITY BILL REPORT ==========
+ID: 101 | Name: Sonu Kumar | Month: November | Amount: 710.00 | Due: 05-12-2026 | Status: Paid
+ID: 102 | Name: Riya Mishra | Month: November | Amount: 450.00 | Due: 05-12-2026 | Status: Unpaid
+ID: 103 | Name: Aniket Sharma | Month: November | Amount: 125.00 | Due: 05-12-2026 | Status: Paid
+ID: 104 | Name: Udisha Kushwaha | Month: November | Amount: 3570.00 | Due: 05-12-2026 | Status: Unpaid
+
+Total Customers : 4
+Total Amount    : Rs. 4855.00
+Paid Bills      : 2
+Unpaid Bills    : 2
+Overdue Bills   : 0

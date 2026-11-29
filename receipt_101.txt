@@ -1,0 +1,15 @@
+========================================
+        ELECTRICITY BILL RECEIPT
+========================================
+Customer ID    : 101
+Customer Name  : Sonu Kumar
+Billing Month  : November
+Units Consumed : 250.00
+Energy Charges : Rs. 600.00
+Fixed Charges  : Rs. 50.00
+Surcharge      : Rs. 60.00
+Total Amount   : Rs. 710.00
+Bill Date      : 21-11-2026
+Due Date       : 05-12-2026
+Payment Status : Paid
+========================================
